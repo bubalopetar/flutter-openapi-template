@@ -1,0 +1,12 @@
+generatorName: dart-dio
+inputSpec: ./YOUR_API_SPEC.yaml  # TODO: replace with your .yaml file name
+outputDir: .
+
+additionalProperties:
+  pubName: your_package_name  # TODO: replace with your package name or comment out if not needed
+  pubVersion: 1.0.0
+  nullableFields: true
+  serializationLibrary: json_serializable
+  enumUnknownDefaultCase: true
+  equalityCheckMethod: equatable
+  useEnumExtension: true
